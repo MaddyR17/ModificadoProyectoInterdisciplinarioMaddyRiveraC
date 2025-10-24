@@ -1,0 +1,28 @@
+p{
+    text-align: justify;
+}
+
+.tabla-estilo{
+  border-collapse: collapse;
+  width: 80%;
+  margin-top: 20px;
+  background-color: white;
+  
+}
+.tabla-estilo, .tabla-estilo th, .tabla-estilo td{
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: left;
+}
+.tabla-estilo th{
+  background-color: #0a4379;
+  color: aliceblue;
+  border-color: #0a4379;
+}
+
+.tabla-estilo td:hover {
+  background-color: #111631;
+  color: aliceblue;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
